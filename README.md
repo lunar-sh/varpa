@@ -14,9 +14,10 @@ for:
 
 An open source, software-configurable `VHF` `RF` power amplifier.
 
-Variable `RF` output power is achieved using two control circuits:
+Variable `RF` output power is achieved using three control circuits:
 * Drain bias (supply) voltage regulator
 * Input drive attenuator
+* Bi-directional coupler & RMS RF power detector
 
 Silicon Lab's `Si4468` tranceiver is used to generate the `PA` input tone.
 
